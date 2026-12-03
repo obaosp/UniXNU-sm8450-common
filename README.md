@@ -16,9 +16,11 @@ This repository is new. The upstream project ships `UniXNU-sm8550-common` only,
 and SM8450 has different UFS PHY, GPU/GMU and clock-controller revisions, so the
 SM8550 layer cannot be reused.
 
-The cupid port that consumes this layer targets **iOS 26.5.2 (23F84)**. See
-[why iOS 26, not iOS 27](https://github.com/obaosp/UniXNU-cupid#why-ios-26-not-ios-27)
-for the 24A446/13432 mismatch that caused the switch.
+The cupid port that consumes this layer targets **iOS 27.0.1 (24A446)**. The
+port reached the userland handoff (SystemOS/Data mounts, launchd exec) before
+development paused when the device was sold; see the
+[handover](https://github.com/obaosp/UniXNU-cupid/blob/main/docs/HANDOVER.md)
+for the final state and remaining work.
 
 ## Scope
 
